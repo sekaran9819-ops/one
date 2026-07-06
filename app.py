@@ -1,1 +1,1 @@
-king of world
+king of pirate
